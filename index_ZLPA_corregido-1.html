@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ZLPA</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:#f5f3ff;color:#222}
+header{background:#10182f;padding:20px 8%;position:sticky;top:0;z-index:10}
+nav{display:flex;justify-content:space-between;align-items:center}
+nav h1{color:white;font-size:32px}
+nav ul{display:flex;list-style:none;gap:25px}
+nav a{color:white;text-decoration:none}
+nav a:hover{color:#9b6cff}
+.hero{min-height:500px;display:flex;align-items:center;background:#10182f;color:white}
+.hero-text{width:50%;padding:60px 8%}
+.hero-text h2{font-size:65px}
+.hero-text h3{font-size:30px;margin:15px 0}
+.hero-text p{font-size:18px;line-height:1.6}
+.hero img{width:50%;height:500px;object-fit:cover}
+button{background:#7c3cff;color:white;border:0;padding:13px 25px;border-radius:8px;cursor:pointer;margin-top:20px;font-size:16px}
+section{padding:70px 8%}
+section span{color:#7040df;font-weight:bold}
+section h2{font-size:38px;margin:15px 0}
+.nosotros{display:flex;align-items:center;gap:50px;background:white}
+.nosotros img{width:50%;height:350px;object-fit:cover;border-radius:15px}
+.nosotros div{flex:1}
+.nosotros p{font-size:17px;line-height:1.7}
+.servicios{text-align:center}
+.cards{display:flex;justify-content:center;gap:25px;flex-wrap:wrap;margin-top:30px}
+.card{width:300px;background:white;border-radius:15px;overflow:hidden;box-shadow:0 5px 20px #0002;text-align:left}
+.card img{width:100%;height:180px;object-fit:cover}
+.card h3{color:#7040df;padding:15px 20px 5px}
+.card p{padding:10px 20px 25px;line-height:1.5}
+.galeria{background:white;text-align:center}
+.imagenes{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:30px}
+.imagenes img{width:100%;height:200px;object-fit:cover;border-radius:12px}
+.contacto{display:flex;gap:50px}
+.contacto-info{flex:1}
+.contacto-info p{margin:15px 0}
+form{flex:1;display:flex;flex-direction:column;gap:15px}
+input,textarea{padding:15px;border:1px solid #ccc;border-radius:8px;font-size:15px}
+textarea{height:120px;resize:none}
+footer{background:#10182f;color:white;text-align:center;padding:30px}
+footer h2{margin-bottom:10px}
+@media(max-width:700px){
+nav{flex-direction:column;gap:15px}
+nav ul{flex-wrap:wrap;justify-content:center}
+.hero{flex-direction:column}
+.hero-text,.hero img{width:100%}
+.hero img{height:300px}
+.nosotros,.contacto{flex-direction:column}
+.nosotros img{width:100%}
+.imagenes{grid-template-columns:1fr 1fr}
+}
+</style>
+</head>
+<body>
+<header>
+<nav>
+<h1>ZLPA</h1>
+<ul>
+<li><a href="#inicio">Inicio</a></li>
+<li><a href="#nosotros">Nosotros</a></li>
+<li><a href="#servicios">Servicios</a></li>
+<li><a href="#galeria">Galería</a></li>
+<li><a href="#contacto">Contacto</a></li>
+</ul>
+</nav>
+</header>
+
+<section id="inicio" class="hero">
+<div class="hero-text">
+<h2>ZLPA</h2>
+<h3>Innovación que transforma</h3>
+<p>Ofrecemos soluciones modernas, sencillas y efectivas para ayudarte a alcanzar tus metas.</p>
+<button onclick="document.getElementById('nosotros').scrollIntoView({behavior:'smooth'})">Conocer más</button>
+</div>
+<img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=1200&q=80" alt="Paisaje de montaña">
+</section>
+
+<section id="nosotros" class="nosotros">
+<img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=900&q=80" alt="Oficina moderna">
+<div>
+<span>SOBRE NOSOTROS</span>
+<h2>¿Quiénes somos?</h2>
+<p>ZLPA es un proyecto dedicado a brindar servicios de calidad, utilizando creatividad, tecnología e innovación.</p>
+</div>
+</section>
+
+<section id="servicios" class="servicios">
+<span>NUESTROS SERVICIOS</span>
+<h2>¿Qué ofrecemos?</h2>
+<div class="cards">
+<article class="card">
+<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=700&q=80" alt="Computadora">
+<h3>Soluciones digitales</h3><p>Creamos soluciones digitales adaptadas a las necesidades de nuestros usuarios.</p>
+</article>
+<article class="card">
+<img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=700&q=80" alt="Trabajo en equipo">
+<h3>Consultoría</h3><p>Te ayudamos a encontrar soluciones prácticas y efectivas.</p>
+</article>
+<article class="card">
+<img src="https://images.unsplash.com/photo-1553775927-a071d5a6a39a?auto=format&fit=crop&w=700&q=80" alt="Tecnología">
+<h3>Soporte técnico</h3><p>Brindamos apoyo para resolver problemas tecnológicos.</p>
+</article>
+</div>
+</section>
+
+<section id="galeria" class="galeria">
+<span>GALERÍA</span>
+<h2>Imágenes de ZLPA</h2>
+<div class="imagenes">
+<img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=700&q=80" alt="Montañas">
+<img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=700&q=80" alt="Oficina">
+<img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=700&q=80" alt="Naturaleza">
+<img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=700&q=80" alt="Edificio">
+</div>
+</section>
+
+<section id="contacto" class="contacto">
+<div class="contacto-info">
+<span>CONTÁCTANOS</span><h2>Hablemos</h2>
+<p>📧 contacto@zlpa.com</p><p>📞 +502 1234-5678</p><p>📍 Guatemala</p>
+</div>
+<form id="formulario">
+<input type="text" id="nombre" placeholder="Nombre" required>
+<input type="email" placeholder="Correo electrónico" required>
+<textarea placeholder="Escribe tu mensaje" required></textarea>
+<button type="submit">Enviar mensaje</button>
+</form>
+</section>
+
+<footer><h2>ZLPA</h2><p>© 2026 ZLPA - Todos los derechos reservados.</p></footer>
+
+<script>
+document.getElementById("formulario").addEventListener("submit",function(e){
+e.preventDefault();
+alert("¡Gracias por contactarnos, "+document.getElementById("nombre").value+"!");
+this.reset();
+});
+</script>
+</body>
+</html>
